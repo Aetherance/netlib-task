@@ -1,0 +1,31 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled files
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test outputs
+Testing/
+CTestTestfile.cmake
+
+# Temp files
+*.log
+*.tmp
+.DS_Store
+
+# Solution files (DO NOT commit)
+*_solution.cpp
+reference_solution/
+answer/
